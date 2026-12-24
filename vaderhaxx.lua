@@ -57,7 +57,7 @@ repeat -- shit actor resolver
 		]], id)
 	end 
 	task.wait(2)
-until mainActor ~= nil or tick() - tried >= 10
+until mainActor ~= nil or tick() - tried >= 5
 
 run([=[
 local disableImageLoading = false
@@ -12620,7 +12620,7 @@ do
 		local charObject = pfModules.CharacterInterface.getCharacterObject()
 		local heldWeapon = currentInfo.heldWeapon()
 		local weaponStat = heldWeapon._weaponData
-		local fireCount = heldWeapon._fireCount
+		local fireCount = 69420 -- heldWeapon._fireCount
 		local pellets = weaponStat.type == "SHOTGUN" and weaponStat.pelletcount or 1
 		local uniqueId = heldWeapon.uniqueId
 
@@ -12638,7 +12638,7 @@ do
 				fireCount
 			}
 		end
-		heldWeapon._fireCount = fireCount
+		-- heldWeapon._fireCount = fireCount
 
 		if movements then
 			networking.send("stance", "crouch")
@@ -20067,7 +20067,7 @@ do
 
 	userinputservice.InputBegan:Connect(function(Input, gameProcessedEvent)
 		if Input.UserInputType == Enum.UserInputType.Keyboard then
-			if Input.KeyCode == Enum.KeyCode.Insert or Input.KeyCode == Enum.KeyCode.Delete or Input.KeyCode == Enum.KeyCode.Backquote then
+			if Input.KeyCode == Enum.KeyCode.Insert or Input.KeyCode == Enum.KeyCode.Delete or Input.KeyCode == Enum.KeyCode.Backquote or Input.KeyCode == Enum.KeyCode.RightShift then then
 				if ui.uiopen then
 					ui:closeui()
 				else
