@@ -20067,7 +20067,7 @@ do
 
 	userinputservice.InputBegan:Connect(function(Input, gameProcessedEvent)
 		if Input.UserInputType == Enum.UserInputType.Keyboard then
-			if Input.KeyCode == Enum.KeyCode.Insert or Input.KeyCode == Enum.KeyCode.Delete or Input.KeyCode == Enum.KeyCode.Backquote or Input.KeyCode == Enum.KeyCode.RightShift then then
+			if Input.KeyCode == Enum.KeyCode.Insert or Input.KeyCode == Enum.KeyCode.Delete or Input.KeyCode == Enum.KeyCode.Backquote or Input.KeyCode == Enum.KeyCode.RightShift then
 				if ui.uiopen then
 					ui:closeui()
 				else
